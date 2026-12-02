@@ -115,6 +115,21 @@ em { font-style: italic; }
 .series__grid figure:hover img { transform: scale(1.04); }
 .series__grid figcaption { font-size: 16px; color: var(--muted); padding: 12px 2px 0; }
 
+/* BUSINESS CONTEXT */
+.compare { padding: 0 var(--pad) clamp(80px, 12vw, 160px); }
+.compare__head { max-width: 760px; margin-bottom: 48px; }
+.compare__head h2 { margin-bottom: 24px; }
+.compare__head p:last-child { font-size: 20px; color: var(--muted); }
+.compare__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.compare__col { background: var(--bg-2); border-radius: 20px; padding: clamp(24px, 3vw, 40px); }
+.compare__col--ai { background: var(--ink); color: var(--bg); }
+.compare__col h3 { font-size: clamp(30px, 3vw, 42px); margin-bottom: 24px; }
+.compare__col li { padding: 14px 0 14px 28px; border-top: 1px solid var(--line); position: relative; }
+.compare__col--ai li { border-color: rgba(242,239,233,.18); }
+.compare__col li::before { content: "—"; position: absolute; left: 0; color: var(--muted); }
+.compare__col--ai li::before { content: "✓"; color: #8C80FF; }
+@media (max-width: 760px) { .compare__grid { grid-template-columns: 1fr; } }
+
 /* BEFORE / AFTER + GALLERY */
 .before-after { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .before-after img, .gallery img { border-radius: 16px; aspect-ratio: 3/4; object-fit: cover; }
