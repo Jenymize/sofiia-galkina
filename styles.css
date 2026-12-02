@@ -168,6 +168,8 @@ em { font-style: italic; }
 .contact__title em { color: #8C80FF; }
 .contact__links { display: flex; gap: 32px; flex-wrap: wrap; margin: 56px 0 96px; font-size: 22px; }
 .contact__links a { text-decoration: none; border-bottom: 1px solid rgba(242,239,233,.4); padding-bottom: 4px; }
+.contact__ref { margin: -48px 0 96px; font-size: 19px; line-height: 1.6; color: #E4DFD6; }
+.contact__ref a { color: inherit; }
 .contact__small { font-size: 15px; color: #B5AFA5; }
 
 /* PLACEHOLDERS (draft only) */
